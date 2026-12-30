@@ -6,8 +6,6 @@ I build WordPress sites that load fast and that clients can edit themselves. Eac
 
 ## Try my starter kit
 
-[![The demo site: a large headline over photos of a door, a window, a staircase and shelves](https://raw.githubusercontent.com/andrew-ajrwebdesign/ajr-starter-theme/main/.github/screenshots/front.webp)](https://playground.wordpress.net/?blueprint-url=https://raw.githubusercontent.com/andrew-ajrwebdesign/ajr-starter-theme/main/blueprint.json)
-
 **[Open the live demo](https://playground.wordpress.net/?blueprint-url=https://raw.githubusercontent.com/andrew-ajrwebdesign/ajr-starter-theme/main/blueprint.json)**. It starts a full WordPress in your browser with this sample site on it. You are already logged in, so choose "Edit Page" and change something.
 
 The kit is two repositories:

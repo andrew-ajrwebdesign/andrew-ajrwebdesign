@@ -17,13 +17,13 @@ The kit is two repositories:
 
 ## Client work
 
-| Site | What I built | PageSpeed, mobile |
+| Site | What I built | Score |
 |---|---|---|
 | [Common Shamans](https://ajrwebdesign.com/case-studies/common-shamans-wordpress-content-platform-build/) | A content library and shop, moved off Squarespace | 99 |
 | [Blades Machinery](https://ajrwebdesign.com/case-studies/blades-machinery-used-machinery-website-rebuild/) | A WooCommerce catalogue of 1,170 quote-only machines, in English and Spanish | 97 |
 | [OC Legal, P.A.](https://ajrwebdesign.com/case-studies/oc-legal-bilingual-law-firm-website-rebuild/) | A law firm site with every page in English and Spanish | 96 |
 
-These are Google's performance scores for each live home page: on launch day for the first two, and in November 2026 for OC Legal.
+The score is Google PageSpeed for the live home page on mobile, out of 100: on launch day for the first two, and in November 2026 for OC Legal.
 
 ## Code worth a look
 

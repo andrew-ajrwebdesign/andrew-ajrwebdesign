@@ -1,21 +1,34 @@
-# Andrew — AJR Web Design
+# Andrew, AJR Web Design
 
-WordPress developer based in Freiburg, Germany. I build fast, client-editable WordPress sites as a full-site-editing block theme plus a settings-driven core plugin, and I look after SEO, performance and Google Ads for the sites I run on retainer.
+I build WordPress sites that load fast and that clients can edit themselves. Each one is a custom block theme plus a small core plugin, with no page builder. I also look after SEO, speed and Google Ads for the sites I run on retainer.
 
-🌐 [ajrwebdesign.com](https://ajrwebdesign.com)
+[ajrwebdesign.com](https://ajrwebdesign.com) · [Case studies](https://ajrwebdesign.com/case-studies/) · [Contact](https://ajrwebdesign.com/contact/) · Freiburg, Germany
 
-## The starter kit
+## Try my starter kit
 
-Every site I build starts from these two repositories:
+[![The demo site: a large headline over photos of a door, a window, a staircase and shelves](https://raw.githubusercontent.com/andrew-ajrwebdesign/ajr-starter-theme/main/.github/screenshots/front.webp)](https://playground.wordpress.net/?blueprint-url=https://raw.githubusercontent.com/andrew-ajrwebdesign/ajr-starter-theme/main/blueprint.json)
 
-- **[ajr-starter-theme](https://github.com/andrew-ajrwebdesign/ajr-starter-theme)**: an FSE block theme. `theme.json` is the design system, every section is a real core block, and the client can edit all of it in the Site Editor.
-- **[ajr-starter-core](https://github.com/andrew-ajrwebdesign/ajr-starter-core)**: the core plugin. It holds business details and schema, Google tags with Consent Mode, the redirect map, image sizes and AI-agent access, and everything it does is a setting. A CI check fails the build if anything is hardcoded.
+**[Open the live demo](https://playground.wordpress.net/?blueprint-url=https://raw.githubusercontent.com/andrew-ajrwebdesign/ajr-starter-theme/main/blueprint.json)**. It starts a full WordPress in your browser with this sample site on it. You are already logged in, so choose "Edit Page" and change something.
 
-[![Try the starter kit in WordPress Playground](https://img.shields.io/badge/Try%20it-WordPress%20Playground-3858e9?logo=wordpress)](https://playground.wordpress.net/?blueprint-url=https://raw.githubusercontent.com/andrew-ajrwebdesign/ajr-starter-theme/main/blueprint.json)
+The kit is two repositories:
 
-## How I work
+- **[ajr-starter-theme](https://github.com/andrew-ajrwebdesign/ajr-starter-theme)** is how the site looks: a block theme where every section is made of core blocks and `theme.json` holds the design.
+- **[ajr-starter-core](https://github.com/andrew-ajrwebdesign/ajr-starter-core)** is what must survive a theme change: business details and schema, Google tags with Consent Mode, redirects and image sizes, each one a setting in the admin.
 
-- **Client-editable first.** No shortcodes, no page-builder lock-in, no HTML blobs.
-- **Nothing hardcoded.** If a value is on the site, it has an admin field.
-- **Measured, not guessed.** Lighthouse 90+ is the floor, and every performance claim in the code comments comes from a real before/after audit.
-- **Gated.** WordPress Coding Standards, PHPStan, unit tests and a pre-deploy gate run before anything ships.
+## Client work
+
+| Site | What I built | PageSpeed, mobile |
+|---|---|---|
+| [Common Shamans](https://ajrwebdesign.com/case-studies/common-shamans-wordpress-content-platform-build/) | A content library and shop, moved off Squarespace | 99 |
+| [Blades Machinery](https://ajrwebdesign.com/case-studies/blades-machinery-used-machinery-website-rebuild/) | A WooCommerce catalogue of 1,170 quote-only machines, in English and Spanish | 97 |
+| [OC Legal, P.A.](https://ajrwebdesign.com/case-studies/oc-legal-bilingual-law-firm-website-rebuild/) | A law firm site with every page in English and Spanish | 96 |
+
+These are Google's performance scores for each live home page: on launch day for the first two, and in November 2026 for OC Legal.
+
+## Code worth a look
+
+- **[Redirects.php](https://github.com/andrew-ajrwebdesign/ajr-starter-core/blob/main/src/Seo/Redirects.php)**: a redirect map you edit as plain text. A rule that points at itself, which would trap visitors in a loop, is thrown away.
+- **[Tags.php](https://github.com/andrew-ajrwebdesign/ajr-starter-core/blob/main/src/Google/Tags.php)**: Google tags can wait until the visitor first scrolls or taps. Visits from an ad load them at once, so ad clicks are still counted.
+- **[check-hardcoded.mjs](https://github.com/andrew-ajrwebdesign/ajr-starter-core/blob/main/bin/check-hardcoded.mjs)**: fails the build if a phone number, email address or postcode is typed into the code instead of saved as a setting.
+
+Both repositories check the WordPress Coding Standards on every push. The plugin also runs its unit tests.
